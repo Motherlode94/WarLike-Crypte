@@ -16,6 +16,18 @@ Application **autonome** de coffre chiffré local, indépendante de WarLike Serv
 - Protection contre certaines courses asynchrones entre chiffrement, verrouillage et changement de phrase maîtresse.
 - Interface locale sans API, backend, services externes ou appels réseau ; Content Security Policy restreinte.
 
+## Organisation du coffre
+
+- **Site web** facultatif par fiche (http ou https uniquement) avec un bouton « Ouvrir » dans un nouvel onglet.
+- **Catégories** facultatives, avec filtre ; la recherche porte aussi sur le site et la catégorie.
+- **Favoris** affichés en tête de liste avec une étoile.
+- **Anciens mots de passe** : quand le mot de passe d'une fiche change, les trois précédents sont gardés dans le coffre chiffré et peuvent être remis dans le champ.
+- **Contrôle du coffre** : mots de passe réutilisés, de robustesse indicative faible, absents ou inchangés depuis plus d'un an. Contrôle local et heuristique : il ne vérifie pas si un mot de passe a fuité.
+- **Délai de verrouillage** réglable (1, 2, 5 ou 10 minutes ; 2 par défaut), enregistré dans le coffre chiffré. Le verrouillage quand l'onglet est masqué reste actif.
+- **Générateur** avec ou sans symboles.
+
+Les coffres et sauvegardes créés avant ces ajouts s'ouvrent sans changement : tous les nouveaux champs sont facultatifs. `vault-tools.js` contient les fonctions pures, testées par `node --test tests/vault-tools.test.mjs`.
+
 ## Déploiement
 
 Site statique : publier la racine du dépôt sur Cloudflare Pages, GitHub Pages, ou exécuter :
