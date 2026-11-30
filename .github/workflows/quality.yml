@@ -14,7 +14,11 @@ jobs:
         with:
           node-version: '22'
       - name: Check JavaScript syntax
-        run: node --check app.js
+        run: |
+          node --check app.js
+          node --check vault-tools.js
+      - name: Unit tests of vault helpers
+        run: node --test tests/vault-tools.test.mjs
       - name: Verify DOM to JavaScript selector contract
         run: node tests/dom-contract.mjs
       - name: Verify application entry points
@@ -34,3 +38,4 @@ jobs:
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/warlike-http.log 2>&1 &
           sleep 2
           node tests/browser-smoke.mjs
+          node tests/browser-batch.mjs

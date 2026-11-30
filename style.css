@@ -16,3 +16,19 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .strength[data-level="strong"]{color:#98e0bd}
 button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #9de7e4;outline-offset:3px}
 @media(max-width:700px){.generatorOption{width:100%;justify-content:flex-start}.inline{align-items:stretch}.inline button{white-space:nowrap}}
+
+/* Favoris, catégories, contrôle du coffre */
+select{font:inherit;display:block;margin-top:8px;width:100%;padding:12px;background:#0d1b24;border:1px solid #4e6972;color:#eff7f7;border-radius:6px}
+.generatorOption select{width:auto;margin:0;padding:9px}
+.generatorOption input[type=checkbox],.check input[type=checkbox]{width:auto;margin:0;display:inline-block}
+.check{display:flex;align-items:center;gap:8px}
+.count{font-size:12px;color:#92a9b2;margin:6px 0}
+.auditBox{margin-top:18px;border-top:1px solid #3c5660;padding-top:14px}
+.auditBox p{font-size:12px;margin:10px 0 6px}
+.auditRow,.historyRow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.auditRow button{padding:6px 9px;font-size:12px}
+.auditNote{color:#92a9b2}
+#historyWrap{margin:10px 0;font-size:12px;color:#bfd1d7}
+#historyWrap summary{cursor:pointer}
+.historyRow{justify-content:space-between;margin-top:8px}
+.entry span{overflow-wrap:anywhere}
