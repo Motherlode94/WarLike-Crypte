@@ -57,3 +57,7 @@ La rotation change la clé du coffre actif uniquement ; les anciennes sauvegarde
 5. Tester les permissions de presse-papiers, l'accessibilité clavier et l'affichage mobile.
 
 Ces tests ne remplacent pas un audit cryptographique et de sécurité indépendant. Les indicateurs de robustesse ne garantissent pas qu'un mot de passe résiste à toutes les attaques.
+
+## Version et règles
+
+Version 0.1.0, déclarée dans `package.json`. `npm test` lance les tests unitaires, le contrat DOM et `tests/policy.test.mjs`, qui vérifie que le coffre ne peut parler à aucun serveur. Les règles du dépôt sont dans `AGENTS.md`.

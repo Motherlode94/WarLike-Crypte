@@ -18,7 +18,7 @@ jobs:
           node --check app.js
           node --check vault-tools.js
       - name: Unit tests of vault helpers
-        run: node --test tests/vault-tools.test.mjs
+        run: node --test tests/vault-tools.test.mjs tests/policy.test.mjs
       - name: Verify DOM to JavaScript selector contract
         run: node tests/dom-contract.mjs
       - name: Verify application entry points
